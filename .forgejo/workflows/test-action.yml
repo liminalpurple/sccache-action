@@ -12,6 +12,7 @@ jobs:
   # once it's rebuilt. This proves the action still compiles, bundles and
   # tests, and that dist/ is exactly what the sources produce.
   build:
+    name: Build & Test
     runs-on: ubuntu-latest
     container:
       image: node:26
@@ -38,6 +39,7 @@ jobs:
           fi
 
   test-action:
+    name: Test Action
     needs: [build]
     runs-on: ubuntu-latest
     steps:

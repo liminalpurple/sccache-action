@@ -12,6 +12,7 @@ on:
 
 jobs:
   mirror-sccache:
+    name: Mirror Binaries
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
